@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1",
+  "name": "@nuxt-layers/file-library",
+  "version": "0.0.0",
+  "classification": "technical",
+  "status": "target-contract",
+  "provides": [
+    {
+      "capability": "FileLibrary",
+      "contractVersion": "1",
+      "interfaces": [
+        "attachment-validation",
+        "attachment-reference"
+      ]
+    }
+  ],
+  "requires": [
+    {
+      "capability": "ErrorNormalisation",
+      "contractVersion": "^1",
+      "optional": false,
+      "purpose": "Public error catalogue type only; no runtime call or initialisation."
+    }
+  ],
+  "publicExports": ["."]
+}
