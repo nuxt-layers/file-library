@@ -45,15 +45,15 @@ Normative. Links follow the latest accepted revision on each default branch; no 
 
 ## Technical specifications
 
-Rows marked *Not re-read* are relied on by edition and were not retrieved when this contract was written.
+Rows marked *Not re-read* are relied on by edition; the publisher's page was not retrieved when this contract was written.
 
 | Entry | Kind | Relied on for | Reference |
 |---|---|---|---|
 | Unicode normalisation | Normative. Not re-read | NFC names | [UAX #15](https://www.unicode.org/reports/tr15/) |
-| Unicode properties | Normative. Not re-read | White_Space, control and bidirectional characters | [UAX #44](https://www.unicode.org/reports/tr44/) |
-| Media type names | Normative. Not re-read | Type and subtype tokens | [RFC 6838](https://www.rfc-editor.org/info/rfc6838/) |
+| Unicode properties | Normative. Page not re-read; the White_Space and Bidi_Control lists in the contract were checked against Unicode 17.0 data | White_Space, control and bidirectional characters | [UAX #44](https://www.unicode.org/reports/tr44/) |
+| Media type names | Informative. Not re-read | Background on type and subtype names; the contract's grammar governs | [RFC 6838](https://www.rfc-editor.org/info/rfc6838/) |
 | SHA-256 | Normative. Not re-read | Digest representation | [FIPS 180-4](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) |
-| JSON Schema | Normative. Not re-read | The machine-readable definition | [Draft 2020-12](https://json-schema.org/draft/2020-12) |
+| JSON Schema | Normative. Verified 2026-12-23 | The machine-readable definition | [Draft 2020-12](https://json-schema.org/draft/2020-12) |
 | ECMAScript 2022 | Normative. Not re-read | Language level | [ECMA-262 13th edition](https://262.ecma-international.org/13.0/) |
 | WCAG 2.2 | Informative. Not re-read | Consumer presentation | [WCAG 2.2](https://www.w3.org/TR/WCAG22/) |
 
